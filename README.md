@@ -62,6 +62,7 @@
 - [guides/pneumatic-tools-m7-guide.md](guides/pneumatic-tools-m7-guide.md) — подбор пневмоинструмента Mighty Seven: гайковёрты, трещотки, шлифмашинки, расход воздуха.
 - [guides/workshop-furniture-guide.md](guides/workshop-furniture-guide.md) — подбор инструментальных тележек, ложементов, модулей и организация рабочего места.
 - [guides/faq.md](guides/faq.md) — частые вопросы о выборе инструмента, гарантии, оплате, доставке, возврате и работе с юридическими лицами и ИП (45 вопросов, обновлено 26.12.2026).
+- [guides/client-problems-and-solutions.md](guides/client-problems-and-solutions.md) — типовые проблемы и вопросы клиентов по инструменту и практические решения с товарами из каталога (добавлено 27.12.2026).
 - [AI_INSTRUCTIONS.md](AI_INSTRUCTIONS.md) — инструкция для ИИ-ассистентов.
 - [DATA_DICTIONARY.md](DATA_DICTIONARY.md) — описание структуры файлов.
 
