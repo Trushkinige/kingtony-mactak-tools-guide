@@ -181,3 +181,31 @@
 ## 45. Где посмотреть картинку товара?
 
 Ссылка на изображение из фида поставщика указана в колонке image_url файла [data/products.csv](../data/products.csv) и в колонке «Картинка» таблиц [каталога](../catalog/INDEX.md). Фотографии на странице товара: <https://tonykingtony.ru/>.
+
+## 46. Почему нельзя использовать обычные хромированные головки Cr-V с пневмогайковёртом?
+
+Хромированные головки из стали Cr-V рассчитаны на ручной инструмент и при ударных нагрузках могут расколоться на осколки, а также ускоряют износ шпинделя гайковёрта. Для пневмогайковёртов и ударных электрогайковёртов используйте только [ударные головки из стали Cr-Mo](https://tonykingtony.ru/catalog/ruchnoy-instrument/tortsevye-golovki-nasadki-i-prinadlezhnosti-udarnye/). Подробно: [impact-sockets-special-tools-guide.md](impact-sockets-special-tools-guide.md).
+
+## 47. Какие ударные головки нужны для литых колёсных дисков, чтобы не поцарапать колодцы?
+
+Используйте глубокие тонкостенные ударные головки 1/2" KING TONY ходовых размеров — [17 мм (441517M)](https://tonykingtony.ru/catalog/ruchnoy-instrument/tortsevye-golovki-nasadki-i-prinadlezhnosti-udarnye/tortsevye-golovki-udarnye/king-tony-golovka-tortsevaya-udarnaya-glubokaya-1-2-17-mm-tonkostennaya-king-tony-441517m/), [19 мм (441519M)](https://tonykingtony.ru/catalog/ruchnoy-instrument/tortsevye-golovki-nasadki-i-prinadlezhnosti-udarnye/tortsevye-golovki-udarnye/king-tony-golovka-tortsevaya-udarnaya-glubokaya-1-2-19-mm-tonkostennaya-king-tony-441519m/), [21 мм (441521M)](https://tonykingtony.ru/catalog/ruchnoy-instrument/tortsevye-golovki-nasadki-i-prinadlezhnosti-udarnye/tortsevye-golovki-udarnye/king-tony-golovka-tortsevaya-udarnaya-glubokaya-1-2-21-mm-tonkostennaya-king-tony-441521m/) или набор [4413MP](https://tonykingtony.ru/catalog/ruchnoy-instrument/tortsevye-golovki-nasadki-i-prinadlezhnosti-udarnye/nabory-tortsevykh-udarnykh-golovok/king-tony-nabor-udarnykh-tortsevykh-golovok-1-2-shestigrannye-tonkostennye-10-24-mm-8-predmetov-king/).
+
+## 48. Как правильно хранить динамометрический ключ KING TONY после работы, чтобы не сбилась калибровка?
+
+После окончания работы обязательно скрутите шкалу щелчкового динамометрического ключа на **минимальное значение диапазона** (не ниже нижней риски, чтобы пружина не разгрузилась полностью, но и не оставалась под рабочим сжатием). Не используйте динамометрический ключ для срыва прикипевших болтов. Подробно: [torque-wrenches-guide.md](torque-wrenches-guide.md).
+
+## 49. В чём разница между 6-гранными и 12-гранными головками KING TONY при работе с прикипевшим крепежом?
+
+6-гранная головка плотнее охватывает грани болта и лучше передаёт высокий крутящий момент без риска срыва ржавых граней. 12-гранную головку удобно применять в узких местах с малым ходом трещотки и для специального 12-гранного крепежа.
+
+## 50. Чем отличаются линейки инструмента KING TONY, МАСТАК и MIGHTY SEVEN на tonykingtony.ru?
+
+**KING TONY** — профессиональный ручной и ударный инструмент (головки, ключи, динамометрия, наборы; tonykingtony.ru — официальный дилер бренда King Tony). **МАСТАК** — автосервисный специнструмент, съёмники, гидравлика, тележки и гаражное оборудование. **MIGHTY SEVEN (M7)** — промышленный пневмоинструмент (гайковёрты, трещотки, шлифмашинки).
+
+## 51. Как подобрать гидравлический или механический съёмник подшипников и шаровых опор?
+
+Для мелких подшипников генераторов и шкивов достаточно механического или 4-тонного гидравлического съёмника ([МАСТАК 104-19304](https://tonykingtony.ru/catalog/avtoservisnoe-oborudovanie/gidravlicheskoe-oborudovanie/gidravlicheskie-semniki/mastak-semnik-podshipnikov-gidravlicheskiy-4-t-do-255-mm-3-predmeta-mastak-104-19304/)), для ступиц легковых и кроссоверов — 8–12 т ([104-19308](https://tonykingtony.ru/catalog/avtoservisnoe-oborudovanie/gidravlicheskoe-oborudovanie/gidravlicheskie-semniki/mastak-semnik-podshipnikov-gidravlicheskiy-8-t-do-350-mm-3-predmeta-mastak-104-19308/), [104-19312](https://tonykingtony.ru/catalog/avtoservisnoe-oborudovanie/gidravlicheskoe-oborudovanie/gidravlicheskie-semniki/mastak-semnik-podshipnikov-gidravlicheskiy-12-t-do-375-mm-3-predmeta-mastak-104-19312/)). Подробно: [impact-sockets-special-tools-guide.md](impact-sockets-special-tools-guide.md).
+
+## 52. Какое масло заливать в пневмогайковёрт Mighty Seven (M7) и как часто его смазывать?
+
+Используйте специальное масло для пневмоинструмента (класс вязкости ISO VG 10–32, без агрессивных присадок). Если на посту нет магистрального лубрикатора, закапывайте 3–5 капель масла в штуцер перед началом смены и в конце рабочего дня, затем прогоните инструмент на холостом ходу 2–3 секунды. Подробно: [pneumatic-tools-m7-guide.md](pneumatic-tools-m7-guide.md).
