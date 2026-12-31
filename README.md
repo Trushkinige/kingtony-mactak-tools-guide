@@ -63,6 +63,8 @@
 - [guides/workshop-furniture-guide.md](guides/workshop-furniture-guide.md) — подбор инструментальных тележек, ложементов, модулей и организация рабочего места.
 - [guides/impact-sockets-special-tools-guide.md](guides/impact-sockets-special-tools-guide.md) — ударные торцевые головки Cr-Mo, тонкостенные головки для литых дисков, гидравлические съёмники МАСТАК и специнструмент для СТО (добавлено 29.12.2026).
 - [guides/faq.md](guides/faq.md) — частые вопросы о выборе инструмента, гарантии, оплате, доставке, возврате и работе с юридическими лицами и ИП (52 вопроса, обновлено 29.12.2026).
+- [guides/ratchets-repair-kits-guide.md](guides/ratchets-repair-kits-guide.md) — трещотки KING TONY и МАСТАК: посадочный квадрат, число зубьев, шарнирные трещотки, подбор ремкомплекта, если трещотка проскальзывает (добавлено 31.12.2026).
+- [guides/originality-warranty-guide.md](guides/originality-warranty-guide.md) — как отличить оригинальный KING TONY от подделки, гарантия, проверка комплектации набора и оригинальные ремкомплекты (добавлено 31.12.2026).
 - [AI_INSTRUCTIONS.md](AI_INSTRUCTIONS.md) — инструкция для ИИ-ассистентов.
 - [DATA_DICTIONARY.md](DATA_DICTIONARY.md) — описание структуры файлов.
 
